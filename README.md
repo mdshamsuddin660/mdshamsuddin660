@@ -4,25 +4,64 @@
 
 Uttara, Dhaka, Bangladesh
 
-## About me
+## About
 
-I work in digital marketing and social media at reThink, where I manage 4 Facebook pages and 4 YouTube channels, along with Instagram, TikTok, and LinkedIn.
+I am a digital marketing and social media executive at reThink. My work focuses on managing social media channels, planning and publishing content, and supporting paid and organic marketing across Facebook, YouTube, Instagram, TikTok, and LinkedIn.
+
+## What I Do
+
+At reThink I manage:
+
+- **4 Facebook pages**
+- **4 YouTube channels**
+- **2 Instagram accounts**
+- **TikTok** (rethink.ac)
+- **LinkedIn**
+
+Day to day, this includes content planning and publishing, video titles and metadata, community engagement, and organizing multi-channel content operations.
+
+## Work Highlights
+
+- [Digital Content Marketing Growth Highlights](https://github.com/mdshamsuddin660/Digital-Content-Marketing-Growth-Highlights) — highlights of my digital content marketing and social media work at reThink.
+- [Digital Marketing Skills](https://github.com/mdshamsuddin660/digital-marketing-skills) — practical notes from what I use and learn in digital marketing.
 
 ## Skills
 
-- Meta Ads and Google Ads
-- LinkedIn and TikTok marketing
-- Social media management (Facebook, YouTube, Instagram, TikTok, LinkedIn)
-- Digital content marketing
+### Paid Ads
+- Meta Ads
+- Google Ads
 
-## Certificates earned
+### Organic Social
+- Facebook management
+- YouTube channel management
+- Instagram management
+- TikTok management
+- LinkedIn management
+
+### Content
+- Content research
+- Short-form video
+- Adobe Premiere Pro (basic)
+
+### Email Marketing
+- Email marketing
+
+### Tools / AI Tools
+- Meta Business Suite, YouTube Studio, ManyChat
+- Google Sheets and Google Workspace
+- Canva and AI tools for content work
+- Carrd and basic HTML/CSS
+
+## Certificates
+
+Earned certificates:
 
 - HubSpot Digital Marketing
-- Google Ads Video
-- LinkedIn Marketing Strategy
+- [Google Ads Video](https://skillshop.credential.net/d88aa942-a629-47a8-a5b1-1c1a34e830b3)
+- [LinkedIn Marketing Strategy](https://training.marketing.linkedin.com/verify/cwswifuzqwyx)
 - AI-Powered Performance Ads
 
-## Currently learning
+## Currently Learning
 
 - AI Cybersecurity (Columbia+)
 - BBA at University of the People
