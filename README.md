@@ -22,6 +22,7 @@ Day to day, this includes content planning and publishing, video titles and meta
 
 ## Work Highlights
 
+- [Social Media Content System](https://github.com/mdshamsuddin660/social-media-content-system) — my practical toolkit for managing many channels consistently: weekly content calendar, post checklist, and page audit templates.
 - [Digital Content Marketing Growth Highlights](https://github.com/mdshamsuddin660/Digital-Content-Marketing-Growth-Highlights) — highlights of my digital content marketing and social media work at reThink.
 - [Digital Marketing Skills](https://github.com/mdshamsuddin660/digital-marketing-skills) — practical notes from what I use and learn in digital marketing.
 
