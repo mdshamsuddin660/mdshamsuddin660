@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Md Shamchu Uddin
 
-<!--
-**mdshamsuddin660/mdshamsuddin660** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Digital Marketing & Social Media Executive at reThink**
 
-Here are some ideas to get you started:
+Uttara, Dhaka, Bangladesh
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+I work in digital marketing and social media at reThink, where I manage 4 Facebook pages and 4 YouTube channels, along with Instagram, TikTok, and LinkedIn.
+
+## Skills
+
+- Meta Ads and Google Ads
+- LinkedIn and TikTok marketing
+- Social media management (Facebook, YouTube, Instagram, TikTok, LinkedIn)
+- Digital content marketing
+
+## Certificates earned
+
+- HubSpot Digital Marketing
+- Google Ads Video
+- LinkedIn Marketing Strategy
+- AI-Powered Performance Ads
+
+## Currently learning
+
+- AI Cybersecurity (Columbia+)
+- BBA at University of the People
+
+## Contact
+
+- Email: mdshamsuddin660@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mdshamsuddin6/
